@@ -1,0 +1,28 @@
+bank,group,swift_bic,iban_bank_code,source
+Abu Dhabi Commercial Bank (ADCB),Conventional banks based in the UAE,ADCBAEAA,003,https://www.adcb.com/en/unb/
+Al Masraf,Conventional banks based in the UAE,ABINAEAA,008,https://almasraf.ae/personal-banking/salary-transfer
+Bank of Sharjah,Conventional banks based in the UAE,SHARAEAS,012,https://www.bankofsharjah.com/en/faqs
+Commercial Bank International,Conventional banks based in the UAE,CLBIAEAD,022,https://www.cbiuae.com/en/personal/contact-and-support/iban-and-swift-code/
+Commercial Bank of Dubai (CBD),Conventional banks based in the UAE,CBDUAEAD,023,https://www.cbd.ae/docs/librariesprovider2/AnnualReports/cbd-2015-annual-report.pdf?sfvrsn=f94d6c6b_4
+Emirates NBD,Conventional banks based in the UAE,EBILAEAD,026,https://www.emiratesnbd.com/en/help-and-support/your-iban-swift-codes-and-routing-numbers
+Mashreq,Conventional banks based in the UAE,BOMLAEAD,033,https://mashreq.com/en/uae/business/banking-solutions/forex-transfer/swift-transfers
+National Bank of Fujairah,Conventional banks based in the UAE,NBFUAEAFDXB,038,https://nbf.ae/contact/
+RAKBANK,Conventional banks based in the UAE,NRAKAEAK,040,https://www.rakbank.ae/en/everyday-banking/send-pay/swiftcodes-remittances
+National Bank of Umm Al Quwain,Conventional banks based in the UAE,UMMQAEAD,042,https://www.nbq.ae/
+United Arab Bank,Conventional banks based in the UAE,UARBAEAA,046,https://www.uab.ae/en/personal/accounts/find-your-iban
+Dubai Islamic Bank (DIB),Islamic banks based in the UAE,DUIBAEAD,024,https://www.dib.ae/personal/other-services/accounts-services/transfer-funds
+Emirates Islamic,Islamic banks based in the UAE,MEBLAEAD,034,https://www.emiratesislamic.ae/en/help-and-support/your-iban-and-swift
+Abu Dhabi Islamic Bank (ADIB),Islamic banks based in the UAE,ABDIAEAD,050,https://www.adib.com/contact-us
+Al Hilal Bank,Islamic banks based in the UAE,HLALAEAA,053,https://www.alhilalbank.ae/en/get-in-touch/call-us
+Ajman Bank,Islamic banks based in the UAE,AJMNAEAJ,057,https://www.ajmanbank.ae/site/files/AB_Wakala_Application_Form_2025.pdf
+Banque Misr,UAE branches of foreign banks,BMISAEAA,015,https://www.banquemisr.ae/personal-accounts/remittances/
+HSBC Bank Middle East,UAE branches of foreign banks,BBMEAEAD,020,https://www.hsbc.ae/international/transfers/
+Citibank,UAE branches of foreign banks,CITIAEAD,021,https://www.citibank.ae/personal-banking/online-services/international-bank-account-number-generator
+Habib Bank AG Zurich,UAE branches of foreign banks,HBZUAEAD,029,https://habibbank.com/iom/downloads/HEBL_Annual_Report_2014.pdf
+Standard Chartered,UAE branches of foreign banks,SCBLAEAD,044,https://www.sc.com/en/uploads/sites/66/content/docs/pvb-singapore-bank-account-details-for-inward-remittance.pdf
+United Bank Limited (UBL),UAE branches of foreign banks,UNILAEAD,047,https://www.ubldigital.com/UAE-Home/Branch-ATM-Locator
+Doha Bank,UAE branches of foreign banks,DOHBAEAD,054,https://www.dohabank.com.qa/international/financial-institutions-trade/swift-linked-branch-offices/
+National Bank of Kuwait,UAE branches of foreign banks,NBOKAEAD,056,https://www.nbk.com/about-nbk-group/our-network/UAE.html
+Wio Bank,Digital banks,WIOBAEAD,086,https://desk.wio.io/support/solutions/articles/501000414615-wio-business-international-transfers-payments
+Zand Bank,Digital banks,ZANDAEAA,,https://www.zand.ae/site-assets/files/Zand_SSI_Updated.pdf
+Mbank (Al Maryah Community Bank),Digital banks,E097AEXX,,https://www.mbank.ae/about/
