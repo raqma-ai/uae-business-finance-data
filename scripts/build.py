@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild data/*.csv from the public pages on raqma.ai. Standard library only.
 
-Fee rows are limited to NOTES: figures read on the provider's own page on CHECKED.
+Fee rows are limited to NOTES: figures read on the provider's own page on CHECKED or CHECKED_ON.
 Re-read those pages before changing CHECKED.
 
     python3 scripts/build.py            # download the pages and write data/
@@ -11,7 +11,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 SITE = "https://raqma.ai"
-CHECKED = "2026-12-23"  # every figure below was read on the provider's own page on this date
+CHECKED = "2026-12-23"  # figures below were read on the provider's own page on this date, except for the rows in CHECKED_ON
+CHECKED_ON = {"Alaan Business Account": "2026-12-24", "Foloosi": "2026-12-24", "botim money for Business": "2026-12-24"}
 # name on raqma.ai -> (VAT on the fee, what the figure covers, official page if it differs from the one on the site)
 NOTES = {
     "Stripe UAE": ("", "Domestic cards", "https://stripe.com/ae/pricing"),
@@ -23,10 +24,13 @@ NOTES = {
     "PayTabs": ("", "SMB plan, from a notice to merchants moved off the Enterprise plan on 28 August 2026. USD 50 minimum in months with sales under USD 2,000", "https://support.paytabs.com/en/support/solutions/articles/60001645971-pricing-plan-update-enterprise-to-smb-migration-what-you-need-to-know"),
     "Zbooni": ("excluded", "All-in-one plan, per order", "https://www.zbooni.com/pricing/all-in-one/"),
     "CCAvenue UAE": ("excluded", "The monthly maintenance fee is payable in advance every April", ""),
+    "Foloosi": ("", "Starter package, UAE cards. Gold is 2.5% + AED 0.75, VIP is 1.5% + AED 0.5; international cards are 3% on all three. There is also a one-time setup fee", "https://www.foloosi.com/pricing"),
+    "Omnispay": ("excluded", "Free Starter plan, UAE cards. International cards: 2.99% + AED 1", "https://omnispay.com/pricing"),
+    "botim money for Business": ("", "2.5% is for UAE cards, 2.8% for international cards", "https://www.botim.money/salary-card"),
     "Wio Business Essential": ("included", "", "https://desk.wio.io/support/solutions/articles/501000414641-wio-business-plans-fees-guide"),
     "ruya Business Current": ("", "", ""),
     "RAKBANK RAKstarter": ("included", "No fee for the first 3 months for customers new to the bank", "https://www.rakbank.ae/globalassets/rakbank/all-pdfs/001---service-and-price-guides/bilingual/010-j00183-sp-vat-businessaccountservices-rakstarter3.pdf"),
-    "Alaan Business Account": ("", "Add-on to an Alaan plan", ""),
+    "Alaan Business Account": ("", "AED 499 for the Alaan Premium plan plus AED 79 for the account, which is an add-on to that plan. The page offers 3 months of Premium free", "https://www.alaan.com/pricing"),
     "Mbank Business Account": ("", "Basic account", "https://www.mbank.ae/business-banking/faqs"),
     "Mashreq NeoBiz Pro": ("excluded", "", "https://www.mashreq.com/-/jssmedia/pdfs/neobiz/NEOBiz_SOC.ashx"),
     "Mashreq NeoBiz Prime": ("excluded", "AED 200 a month below the minimum balance", "https://www.mashreq.com/-/jssmedia/pdfs/neobiz/NEOBiz_SOC.ashx"),
@@ -37,6 +41,7 @@ NOTES = {
     "Pemo": ("included", "", ""),
     "Wio Business cards": ("", "Comes with a Wio Business account, which has its own monthly fee", ""),
     "Alaan": ("included", "", ""),
+    "Qashio": ("", "Free Lite plan, up to 3 users and 6 cards", "https://www.qashio.com/pricing"),
     "Pluto": ("included", "Free tier, up to 5 card users", ""),
 }
 UNCHECKED = {"Alaan Business Account", "Pemo", "Wio Business cards"}  # monthly fee of the card or minimum balance not confirmed
@@ -79,7 +84,7 @@ def product(url):
 
 def checked(name, fallback):
     vat, note, page = NOTES[name]
-    return {"vat_on_fee": vat, "note": note, "checked_on": CHECKED, "official_source": page or fallback}
+    return {"vat_on_fee": vat, "note": note, "checked_on": CHECKED_ON.get(name, CHECKED), "official_source": page or fallback}
 
 
 def val(v, none=""):

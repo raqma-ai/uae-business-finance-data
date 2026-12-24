@@ -2,7 +2,7 @@
 
 Published prices of business bank accounts, payment gateways and corporate cards in the UAE, plus SWIFT and IBAN bank codes. Collected by [Raqma](https://raqma.ai/en/), a UAE comparison site. Plain CSV, free to reuse.
 
-**Snapshot: 23 December 2026.** Providers change prices without notice, so check the linked official page before you rely on a number.
+**Snapshot: 24 December 2026.** Providers change prices without notice, so check the linked official page before you rely on a number.
 
 ## Files
 
@@ -33,9 +33,14 @@ Published prices of business bank accounts, payment gateways and corporate cards
 
 [CC BY 4.0](LICENSE). You may copy, change and use the data commercially if you credit Raqma and link to the page the data came from. For example:
 
-> Raqma, "UAE business finance data", 23 December 2026, https://raqma.ai/en/data/
+> Raqma, "UAE business finance data", 24 December 2026, https://raqma.ai/en/data/
 
 Provider names and trade marks belong to their owners. Raqma may earn a commission when it introduces a reader to some providers. Rows are included by the rule above, not by payment: [how Raqma makes money](https://raqma.ai/en/how-we-make-money/).
+
+## Changes
+
+- **24 December 2026.** Corrected: Alaan Business Account is AED 578 a month, not AED 79, because it needs the Premium plan. Added: Foloosi, Omnispay, botim money for Business and Qashio.
+- **23 December 2026.** First version.
 
 ## Corrections
 
